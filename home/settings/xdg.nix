@@ -18,17 +18,17 @@
       };
       nvim = {
         name = "Neovim wrapper";
-	      noDisplay = true;
+	    noDisplay = true;
       };
       qt5ct = {
         name = "Qt5 Settings";
-	      exec = "qt5ct";
-	      noDisplay = true;
+	    exec = "qt5ct";
+	    noDisplay = true;
       };
       qt6ct = {
         name = "Qt6 Settings";
-	      exec = "qt6ct";
-	      noDisplay = true;
+	    exec = "qt6ct";
+	    noDisplay = true;
       };
       btop = {
         name = "btop++";
